@@ -1,6 +1,6 @@
 # Politique de confidentialité de Lumaé Android
 
-Version du 18 décembre 2026 · Salamandre Studio · Application `com.lumae.fasting`
+Version du 26 décembre 2026 · Salamandre Studio · Application `com.lumae.fasting`
 
 Lumaé est une application de suivi du jeûne et du bien-être destinée aux adultes. L’application fonctionne sans compte Lumaé et n’intègre pas de publicité.
 
@@ -10,7 +10,7 @@ L’application conserve vos jeûnes, votre hydratation, votre journal, vos prod
 
 ## Autorisations facultatives
 
-La caméra sert à lire les codes-barres et les QR Duo sur l’appareil. Le QR Duo permet de transmettre les informations affichées à la personne avec laquelle vous le partagez. La localisation approximative sert à calculer les heures solaires quand vous choisissez la détection. L’activité physique sert au compteur de pas. Les notifications et les alarmes servent aux rappels du chrono et d’hydratation.
+La caméra sert à lire les codes-barres et les QR Duo sur l’appareil. Le QR Duo permet de transmettre les informations affichées à la personne avec laquelle vous le partagez. L’activité physique sert au compteur de pas. Les notifications et les alarmes servent aux rappels du chrono et d’hydratation.
 
 ## Health Connect
 
@@ -28,7 +28,7 @@ Pour une question de confidentialité ou une demande relative à vos droits, éc
 
 ## Lumaé Android privacy policy
 
-Effective December 18, 2026 · Salamandre Studio · App `com.lumae.fasting`
+Effective December 26, 2026 · Salamandre Studio · App `com.lumae.fasting`
 
 Lumaé is a fasting and wellness tracker for adults. It requires no Lumaé account and includes no advertising.
 
@@ -38,7 +38,7 @@ Lumaé stores fasting sessions, water intake, journal entries, custom products, 
 
 ### Optional permissions and Health Connect
 
-The camera reads product barcodes and Duo QR codes on-device. Sharing your Duo QR code sends the displayed information to the person you share it with. Approximate location is used to calculate solar times when you ask for detection. Physical activity is used for step counting. Notifications and alarms provide timer and hydration reminders.
+The camera reads product barcodes and Duo QR codes on-device. Sharing your Duo QR code sends the displayed information to the person you share it with. Physical activity is used for step counting. Notifications and alarms provide timer and hydration reminders.
 
 With your permission, Lumaé writes water logs to Health Connect and reads hydration for a summary. You can separately allow sleep and heart-rate readings to see those measurements in Lumaé. Other apps you authorize in Health Connect can access records according to their permissions. You can manage access or delete stored records in Health Connect. Lumaé does not use this information for advertising.
 
